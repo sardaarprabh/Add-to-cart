@@ -19,12 +19,13 @@ Regenerate with: `pip install reportlab && python3 make_book.py .`
 - Answer KDP's AI-content question honestly for each title (see the main notes).
 
 ## Unit economics (US, 8.5x11 black ink, white paper, ~100 pages)
-Printing cost is about $2.30 (flat fee for short books). Check the exact cost in KDP's pricing calculator.
+8.5x11 counts as a **large trim** (wider than 6.12"), so printing costs about $2.84 per copy
+for 24-110 pages, and $1.00 + $0.017 per page above that. Check the exact cost in KDP's pricing calculator.
 
 | List price | Royalty rate | Royalty per sale |
 |---|---|---|
-| $7.99 | 50% | $4.00 - $2.30 = **~$1.70** |
-| $8.99 | 50% | $4.50 - $2.30 = **~$2.20** |
-| $9.99 | 60% | $5.99 - $2.30 = **~$3.69** |
+| $7.99 | 50% | $4.00 - $2.84 = **~$1.16** |
+| $8.99 | 50% | $4.50 - $2.84 = **~$1.66** |
+| $9.99 | 60% | $5.99 - $2.84 = **~$3.15** |
 
 Since June 2025, books priced below about $9.99 / £7.99 / €9.99 earn 50% instead of 60%.
